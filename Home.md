@@ -1,4 +1,5 @@
-# CarNest
+## CarNest
+
 Este es un ecommerce de carros usados, la plataforma actuara sobre el modelo de una concesionaria en el cual actuara como intermediario directo y propietario de los vehículos, adquiriendo automóviles usados a particulares o proveedores, almacenándolos como inventario propio y posteriormente revendiéndolos a través de medios digitales con un margen de ganancia.
 
 
