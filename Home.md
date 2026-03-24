@@ -5,6 +5,7 @@ Este es un ecommerce de carros usados, la plataforma actuara sobre el modelo de 
 - [Entregable](https://github.com/agarciac5/CarNest/wiki/Entregable-1‐4)
 - [Guía de estilo de programación](https://github.com/agarciac5/CarNest/wiki/Guía-de-estilo-de-programación)
 - [Reglas de programación](https://github.com/agarciac5/CarNest/wiki/Reglas-de-programación)
+- [Capturas de pantalla](https://github.com/agarciac5/CarNest/wiki/Capturas-de-pantalla)
 
 
 
