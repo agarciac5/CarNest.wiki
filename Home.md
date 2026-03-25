@@ -16,6 +16,6 @@ Este es un ecommerce de carros usados, la plataforma actuara sobre el modelo de 
 |-----------------------------------|--------------------------|
 | Alejandro Flórez Cadavid          | aflorezc@eafit.edu.co    |
 | Alejandro Garcia Cortes           | agarciac5@eafit.edu.co   |
-| David Alejandro Ramirez           | daguisaoo@eafit.edu.co   |
+| David Alejandro Ramirez           | daramirez9@eafit.edu.co  |
 
 
